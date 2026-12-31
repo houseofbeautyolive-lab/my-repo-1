@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171411">
+<meta name="description" content="Discover beauty essentials at HOB BEAUTY DUBAI. Shop skincare, makeup and beauty favourites.">
+<title>HOB BEAUTY DUBAI | Luxury Beauty</title>
+<style>
+:root{--ink:#171411;--gold:#b99a62;--cream:#f7f3ed;--paper:#fffdfa;--muted:#746d63;--line:#e8e0d5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,textarea,select{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}
+.topbar{background:var(--ink);color:#fff;text-align:center;padding:10px 14px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+header{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#fffdfa;position:sticky;top:0;z-index:10}
+.logo{font-family:Georgia,serif;font-size:21px;letter-spacing:2px;font-weight:bold}.logo small{display:block;font:9px Arial;letter-spacing:4px;text-align:center;color:var(--gold);margin-top:4px}
+nav{display:flex;gap:27px;font-size:12px;letter-spacing:1px;text-transform:uppercase}nav a:hover{color:var(--gold)}
+.header-actions{display:flex;gap:12px;align-items:center}.iconbtn{border:1px solid var(--line);background:white;padding:10px 13px;cursor:pointer}.cart-count{background:var(--gold);color:white;border-radius:50%;font-size:10px;padding:3px 6px;margin-left:4px}
+.menu{display:none}
+.hero{min-height:480px;background:linear-gradient(90deg,rgba(19,16,13,.78),rgba(19,16,13,.12)),url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:70px 9%;color:white}
+.hero-copy{max-width:520px}.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:bold}.hero h1{font:clamp(42px,6vw,74px)/1.04 Georgia,serif;font-weight:normal;margin:18px 0}.hero p{color:#eee6dc;line-height:1.8;max-width:420px;font-size:14px}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#fff;padding:15px 24px;text-transform:uppercase;letter-spacing:1.5px;font-size:11px;cursor:pointer;transition:.2s}.btn:hover{background:#96794b}.btn.dark{background:var(--ink);border-color:var(--ink)}.btn.outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+section{padding:75px 7%}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font:38px Georgia,serif;font-weight:normal;margin:12px 0}.section-head p{color:var(--muted);font-size:13px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;background:var(--cream);padding:28px 7%;text-align:center}.feature{font:16px Georgia,serif}.feature span{display:block;font:10px Arial;letter-spacing:1px;color:var(--muted);margin-top:7px}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.toolbar input,.toolbar select{padding:12px;border:1px solid var(--line);background:white;color:var(--ink)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{min-width:0}.product-image{height:270px;background:var(--cream);position:relative;overflow:hidden}.product-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product:hover img{transform:scale(1.05)}.tag{position:absolute;top:12px;left:12px;background:white;padding:7px 10px;font-size:9px;letter-spacing:1px;text-transform:uppercase}.product h3{font:18px Georgia,serif;margin:14px 0 6px}.product .desc{font-size:11px;color:var(--muted);line-height:1.5;min-height:32px}.price-row{display:flex;align-items:center;justify-content:space-between;margin-top:12px}.price{font-size:14px;font-weight:bold}.add{border:1px solid var(--ink);background:white;padding:10px 13px;font-size:10px;text-transform:uppercase;letter-spacing:1px;cursor:pointer}.add:hover{background:var(--ink);color:white}
+.about{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}.about img{width:100%;height:400px;object-fit:cover}.about h2{font:42px Georgia,serif;font-weight:normal}.about p{color:var(--muted);line-height:1.9;font-size:13px}
+.contact-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.contact-info h2{font:40px Georgia,serif;font-weight:normal}.contact-info p{color:var(--muted);font-size:13px;line-height:1.8}.form{display:grid;gap:13px}.form input,.form textarea{width:100%;padding:15px;border:1px solid var(--line);background:white;outline:none}.form textarea{min-height:120px;resize:vertical}
+footer{background:var(--ink);color:#eee;padding:40px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-note{font-size:11px;color:#bdb4a8;line-height:1.7}
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#20b858;color:white;border-radius:50px;padding:14px 18px;z-index:20;box-shadow:0 5px 22px #0002;font-size:12px;font-weight:bold}
+.drawer-backdrop{display:none;position:fixed;inset:0;background:#0007;z-index:30}.drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,100%);background:white;z-index:31;transform:translateX(105%);transition:.25s;padding:25px;display:flex;flex-direction:column}.drawer.open{transform:translateX(0)}.drawer-backdrop.show{display:block}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.drawer-head h2{font:26px Georgia,serif;font-weight:normal}.close{border:0;background:none;font-size:25px;cursor:pointer}.cart-items{overflow:auto;flex:1;padding:10px 0}.cart-item{display:grid;grid-template-columns:65px 1fr auto;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}.cart-item img{width:65px;height:70px;object-fit:cover}.cart-item strong{font:15px Georgia,serif}.cart-item small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;align-items:center;gap:8px;margin-top:8px}.qty button{border:1px solid var(--line);background:white;width:25px;height:25px;cursor:pointer}.remove{border:0;background:none;color:#9b554c;font-size:11px;cursor:pointer}.cart-foot{border-top:1px solid var(--line);padding-top:17px}.total{display:flex;justify-content:space-between;font-weight:bold;margin-bottom:15px}.empty{text-align:center;color:var(--muted);padding:40px 0;font-size:13px}
+@media(max-width:850px){nav{display:none}.menu{display:inline-block}.products{grid-template-columns:repeat(2,1fr)}.product-image{height:240px}.about{grid-template-columns:1fr;gap:25px}.about img{height:300px}.contact-wrap{grid-template-columns:1fr}.hero{min-height:440px;padding:55px 7%}}
+@media(max-width:480px){header{height:66px;padding:0 5%}.logo{font-size:17px}.hero{min-height:420px}.hero h1{font-size:46px}.products{gap:13px}.product-image{height:190px}.product h3{font-size:16px}.add{padding:9px 8px}.toolbar{align-items:stretch;flex-direction:column}.toolbar input,.toolbar select{width:100%}section{padding:55px 5%}.features{padding:22px 5%;gap:8px}.feature{font-size:13px}footer{flex-direction:column;text-align:center}.whatsapp{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<div class="topbar">A little luxury, every day · HOB BEAUTY DUBAI</div>
+<header>
+  <button class="iconbtn menu" onclick="document.getElementById('shop').scrollIntoView()">☰</button>
+  <a class="logo" href="#">HOB BEAUTY DUBAI<small>BEAUTY · CARE · CONFIDENCE</small></a>
+  <nav><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a></nav>
+  <div class="header-actions"><button class="iconbtn" onclick="openCart()">Bag <span class="cart-count" id="cartCount">0</span></button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow">Your beauty, elevated</div><h1>Beauty is in<br>the details.</h1><p>Discover your next beauty favourite. Thoughtfully selected essentials for your everyday glow and special moments.</p><a class="btn" href="#shop">Explore the collection</a></div>
+</section>
+<div class="features">
+  <div class="feature">Curated beauty<span>Handpicked favourites</span></div>
+  <div class="feature">Personal service<span>We're here to help</span></div>
+  <div class="feature">Easy ordering<span>Order directly on WhatsApp</span></div>
+</div>
+<section id="shop">
+  <div class="section-head"><div class="eyebrow">The collection</div><h2>Shop beauty essentials</h2><p>Explore the edit. Add your favourites to your bag and order with us on WhatsApp.</p></div>
+  <div class="toolbar"><input id="search" type="search" placeholder="Search products..." aria-label="Search products"><select id="category" aria-label="Filter category"><option value="all">All categories</option><option value="Skincare">Skincare</option><option value="Makeup">Makeup</option><option value="Body care">Body care</option><option value="Fragrance">Fragrance</option></select></div>
+  <div class="products" id="products"></div>
+</section>
+<section class="about" id="about">
+  <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85" alt="Luxury skincare products">
+  <div><div class="eyebrow">A note from HOB</div><h2>Make room for your glow.</h2><p>Welcome to HOB BEAUTY DUBAI — a beauty destination celebrating confidence, self-care and the little rituals that make you feel your best. Browse our curated selection and message us for product questions or personalised assistance.</p><a class="btn dark" href="#contact">Get in touch</a></div>
+</section>
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-info"><div class="eyebrow">We'd love to hear from you</div><h2>Let's talk beauty.</h2><p>Have a question about a product, an order or a recommendation? Send us a message and we'll get back to you.</p><p><strong>WhatsApp</strong><br>+91 83607 68874</p><p>HOB BEAUTY DUBAI</p></div>
+    <form class="form" id="contactForm"><input id="cname" required placeholder="Your name" aria-label="Your name"><input id="cemail" type="email" placeholder="Email address (optional)" aria-label="Email address"><textarea id="cmessage" required placeholder="How can we help?" aria-label="Message"></textarea><button class="btn dark" type="submit">Send enquiry on WhatsApp</button></form>
+  </div>
+</section>
+</main>
+<footer><a class="logo" href="#">HOB BEAUTY DUBAI<small>BEAUTY · CARE · CONFIDENCE</small></a><div class="footer-note">© <span id="year"></span> HOB BEAUTY DUBAI. All rights reserved.<br>Product photos are illustrative. Please confirm product details and availability.</div></footer>
+<a class="whatsapp" id="waFloat" href="#" target="_blank" rel="noopener">☏ WhatsApp us</a>
+<div class="drawer-backdrop" id="backdrop" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h2>Your shopping bag</h2><button class="close" onclick="closeCart()" aria-label="Close cart">×</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot"><div class="total"><span>Subtotal</span><span id="subtotal">AED 0.00</span></div><button class="btn dark" style="width:100%" onclick="checkout()">Order on WhatsApp</button><p style="font-size:10px;color:#746d63;line-height:1.5">Delivery charges and payment arrangements will be confirmed with you directly.</p></div>
+</aside>
+<script>
+const WHATSAPP_NUMBER = "918360768874"; // International format, digits only.
+const products = [
+ {id:1,name:"Radiance Face Serum",category:"Skincare",price:89,desc:"A lightweight daily glow ritual.",tag:"Bestseller",img:"https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80"},
+ {id:2,name:"Hydra Glow Moisturiser",category:"Skincare",price:75,desc:"A comforting hydration essential.",tag:"Daily care",img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80"},
+ {id:3,name:"Velvet Matte Lip Colour",category:"Makeup",price:49,desc:"A polished finish for every look.",tag:"New",img:"https://images.unsplash.com/photo-1586816001966-79b736744398?auto=format&fit=crop&w=700&q=80"},
+ {id:4,name:"Silk Finish Foundation",category:"Makeup",price:99,desc:"Your base for a smooth, fresh look.",tag:"Beauty edit",img:"https://images.unsplash.com/photo-1631214540242-9c4b4c1c6c1b?auto=format&fit=crop&w=700&q=80"},
+ {id:5,name:"Nourish Body Butter",category:"Body care",price:65,desc:"A rich-feeling self-care treat.",tag:"Self care",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+ {id:6,name:"Rose Petal Body Mist",category:"Fragrance",price:59,desc:"A soft finishing touch for your day.",tag:"Favourite",img:"https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=700&q=80"},
+ {id:7,name:"Gentle Cleansing Balm",category:"Skincare",price:69,desc:"A gentle first step in your routine.",tag:"Essentials",img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+ {id:8,name:"Luminous Highlight Powder",category:"Makeup",price:55,desc:"A soft touch of luminous radiance.",tag:"Glow",img:"https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=80"}
+];
+let cart = JSON.parse(localStorage.getItem("hobCart") || "[]");
+const money = n => "₹" + n.toFixed(2);
+function renderProducts(){
+ const q=document.getElementById("search").value.toLowerCase(),cat=document.getElementById("category").value;
+ const filtered=products.filter(p=>(cat==="all"||p.category===cat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
+ document.getElementById("products").innerHTML=filtered.map(p=>`<article class="product"><div class="product-image"><img loading="lazy" src="${p.img}" alt="${p.name}"><span class="tag">${p.tag}</span></div><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price-row"><span class="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})">Add to bag +</button></div></article>`).join("")||"<p>No products found. Try another search.</p>";
+}
+function save(){localStorage.setItem("hobCart",JSON.stringify(cart));renderCart();document.getElementById("cartCount").textContent=cart.reduce((s,i)=>s+i.qty,0)}
+function addToCart(id){const item=cart.find(i=>i.id===id);if(item)item.qty++;else cart.push({id,qty:1});save();openCart()}
+function changeQty(id,delta){const item=cart.find(i=>i.id===id);if(!item)return;item.qty+=delta;if(item.qty<=0)cart=cart.filter(i=>i.id!==id);save()}
+function renderCart(){
+ const el=document.getElementById("cartItems");
+ if(!cart.length){el.innerHTML='<div class="empty">Your bag is waiting for a little beauty.</div>';document.getElementById("subtotal").textContent=money(0);return}
+ el.innerHTML=cart.map(i=>{const p=products.find(x=>x.id===i.id);return `<div class="cart-item"><img src="${p.img}" alt=""><div><strong>${p.name}</strong><small>${money(p.price)}</small><div class="qty"><button onclick="changeQty(${p.id},-1)">−</button>${i.qty}<button onclick="changeQty(${p.id},1)">+</button></div></div><button class="remove" onclick="changeQty(${p.id},-${i.qty})">Remove</button></div>`}).join("");
+ document.getElementById("subtotal").textContent=money(cart.reduce((s,i)=>s+products.find(p=>p.id===i.id).price*i.qty,0));
+}
+function openCart(){document.getElementById("drawer").classList.add("open");document.getElementById("backdrop").classList.add("show")}
+function closeCart(){document.getElementById("drawer").classList.remove("open");document.getElementById("backdrop").classList.remove("show")}
+function sendWhatsApp(message){window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank","noopener")}
+function checkout(){
+ if(!cart.length){alert("Your shopping bag is empty.");return}
+ const lines=cart.map(i=>{const p=products.find(x=>x.id===i.id);return `• ${p.name} x ${i.qty} — ${money(p.price*i.qty)}`});
+ const total=cart.reduce((s,i)=>s+products.find(p=>p.id===i.id).price*i.qty,0);
+ sendWhatsApp("Hello HOB BEAUTY DUBAI! I'd like to place an order:\n\n"+lines.join("\n")+"\n\nSubtotal: "+money(total)+"\n\nPlease confirm availability, delivery charges and payment options.");
+}
+document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("cname").value.trim(),em=document.getElementById("cemail").value.trim(),m=document.getElementById("cmessage").value.trim();if(!n||!m)return;sendWhatsApp("Hello HOB BEAUTY DUBAI!\n\nContact enquiry\nName: "+n+"\nEmail: "+(em||"Not provided")+"\nMessage: "+m)});
+document.getElementById("search").addEventListener("input",renderProducts);document.getElementById("category").addEventListener("change",renderProducts);
+document.getElementById("waFloat").href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent("Hello HOB BEAUTY DUBAI! I'd like to know more about your products.");
+document.getElementById("year").textContent=new Date().getFullYear();renderProducts();save();
+</script>
+</body>
+</html>
